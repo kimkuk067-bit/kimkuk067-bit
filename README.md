@@ -1,3 +1,5 @@
+<img src="https://raw.githubusercontent.com/kimkuk067-bit/kimkuk067-bit/main/assets/ai-native-banner.png" alt="AI Native | 지구 위에서 윙크하는 로봇 / A robot winking above Earth" width="100%">
+
 # Dokkaebi Lab
 
 ## AI Native | AI 네이티브
