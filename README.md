@@ -1,16 +1,23 @@
-## Hi there 👋
+# Dokkaebi Lab
 
-<!--
-**kimkuk067-bit/kimkuk067-bit** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**AI 네이티브**
 
-Here are some ideas to get you started:
+AI로 무엇이든 시도합니다. 분야를 가리지 않고 필요한 문제를 연구하며, 다른 사람도 계속 쓸 수 있는 결과를 선별해 공개합니다.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 재사용 자산
+
+| 분류 | 공개 대상 |
+| :--- | :--- |
+| **01　연구와 데이터**<br>Research & Data | 연구 보고서, 방법론, 데이터셋, 벤치마크 |
+| **02　지식과 교육**<br>Knowledge & Education | 도메인 지식, 교안, 실습 자료 |
+| **03　스킬과 에이전트**<br>Skills & Agents | 스킬, 에이전트, 오케스트레이션 |
+| **04　소프트웨어와 도구**<br>Software & Tools | 오픈소스, 독립 프로그램, 라이브러리, CLI, MCP 서버 |
+| **05　디자인과 창작 자산**<br>Creative Assets | 디자인 시스템, 템플릿, 그래픽, 영상 소재 |
+
+현재 등록된 자산은 없습니다. [선정 기준과 등록 방법](https://github.com/kimkuk067-bit/kimkuk067-bit/blob/main/ASSETS.md)
+
+## [서비스 개발 포트폴리오](https://github.com/kimkuk067-bit/ai-portfolio)
+
+AI 작업 관리, 기업 IT 지원, 콘텐츠 제작, 시장 분석 분야에서 개발한 서비스 6개를 소개합니다. 각 프로젝트에서 어떤 문제를 발견했고, 어떻게 구현했으며, 어디까지 검증했는지 확인할 수 있습니다.
+
+[서비스별 화면과 검증 기록](https://github.com/kimkuk067-bit/ai-portfolio)　/　[해커톤 코드와 데모](https://github.com/kimkuk067-bit/market-atlas-cmc-hackathon)　/　[개발 포트폴리오 PDF](https://github.com/kimkuk067-bit/ai-portfolio/blob/main/docs/01-development.pdf)
