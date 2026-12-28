@@ -6,13 +6,13 @@ AI로 무엇이든 시도합니다. 분야를 가리지 않고 필요한 문제�
 
 ## 재사용 자산
 
-| 분류 | 공개 대상 |
+| 분류 / Category | 공개 대상 / What We Share |
 | :--- | :--- |
-| **01　연구와 데이터**<br>Research & Data | 연구 보고서, 방법론, 데이터셋, 벤치마크 |
-| **02　지식과 교육**<br>Knowledge & Education | 도메인 지식, 교안, 실습 자료 |
-| **03　스킬과 에이전트**<br>Skills & Agents | 스킬, 에이전트, 오케스트레이션 |
-| **04　소프트웨어와 도구**<br>Software & Tools | 오픈소스, 독립 프로그램, 라이브러리, CLI, MCP 서버 |
-| **05　디자인과 창작 자산**<br>Creative Assets | 디자인 시스템, 템플릿, 그래픽, 영상 소재 |
+| **01　연구와 데이터**<br>Research & Data | 연구 보고서, 방법론, 데이터셋, 벤치마크<br>Research reports, methodologies, datasets, and benchmarks |
+| **02　지식과 교육**<br>Knowledge & Education | 도메인 지식, 교안, 실습 자료<br>Domain knowledge, lesson plans, and hands-on exercises |
+| **03　스킬과 에이전트**<br>Skills & Agents | 스킬, 에이전트, 오케스트레이션<br>Skills, agents, and orchestration workflows |
+| **04　소프트웨어와 도구**<br>Software & Tools | 오픈소스, 독립 프로그램, 라이브러리, CLI, MCP 서버<br>Open-source software, standalone apps, libraries, CLI tools, and MCP servers |
+| **05　디자인과 창작 자산**<br>Creative Assets | 디자인 시스템, 템플릿, 그래픽, 영상 소재<br>Design systems, templates, graphics, and video assets |
 
 현재 등록된 자산은 없습니다. [선정 기준과 등록 방법](https://github.com/kimkuk067-bit/kimkuk067-bit/blob/main/ASSETS.md)
 
