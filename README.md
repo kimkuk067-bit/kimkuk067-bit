@@ -35,4 +35,6 @@ AI 작업 관리, 기업 IT 지원, 콘텐츠 제작, 시장 분석 분야에서
 Explore six projects in AI workflow management, enterprise IT support, content production, and market analysis. Each case explains the problem I identified, what I built, and what I verified.
 
 [서비스별 화면과 검증 기록 / Project Screenshots and Tests](https://github.com/kimkuk067-bit/ai-portfolio)  
-[해커톤 코드와 데모 / Hackathon Code and Demo](https://github.com/kimkuk067-bit/market-atlas-cmc-hackathon)
+[해커톤 코드와 데모 / Hackathon Code and Demo](https://github.com/kimkuk067-bit/market-atlas-cmc-hackathon)  
+[개발 포트폴리오 PDF / Development Portfolio (PDF)](https://github.com/kimkuk067-bit/ai-portfolio/blob/main/docs/01-development.pdf)  
+[비개발 문제 해결과 AI 활용 PDF / AI in Practice (PDF)](https://github.com/kimkuk067-bit/ai-portfolio/blob/main/docs/02-ai-in-practice.pdf)
