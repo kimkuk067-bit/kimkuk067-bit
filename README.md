@@ -4,32 +4,29 @@
 
 ## AI Native | AI 네이티브
 
-### AI 핵심 역량 5단계 | Five Core Competencies for Working with AI
-
-| 역량 / Competency | 스스로에게 묻는 질문 / Questions I Ask Myself |
-| :--- | :--- |
-| **01　학습력**<br>Learning | 처음 접하는 분야도 빠르게 배울 수 있는가?<br>Can I get up to speed quickly in an unfamiliar field? |
-| **02　문제 발견력**<br>Problem Discovery | 다른 사람이 놓친 중요한 문제를 발견할 수 있는가?<br>Can I spot an important problem others have missed? |
-| **03　판단력**<br>Judgment | AI가 제시한 여러 해결책 중 올바른 방법을 선택할 수 있는가?<br>Can I choose the right approach from the options AI suggests? |
-| **04　실행력**<br>Execution | 선택한 방법을 실제 환경에 적용하고 성과를 입증할 수 있는가?<br>Can I put that approach into practice and demonstrate the results? |
-| **05　개선력**<br>Improvement | 실패했을 때 내가 잘못 알고 있던 점을 바로잡고 다시 실행할 수 있는가?<br>When I fail, can I correct what I misunderstood and try again? |
-
 AI로 무엇이든 시도합니다. 분야를 가리지 않고 필요한 문제를 연구하며, 다른 사람도 계속 쓸 수 있는 결과를 선별해 공개합니다.
 
 With AI, no field is off limits. I explore problems across disciplines and share work that others can keep using.
 
-## 재사용 자산 | Reusable Assets
+### AI 핵심 역량 5단계 | Five Core Competencies for Working with AI
+
+| 역량 / Competency | 스스로에게 묻는 질문 / Questions I Ask Myself |
+| :--- | :--- |
+| **학습력**<br>Learning | 처음 접하는 분야도 빠르게 배울 수 있는가?<br>Can I get up to speed quickly in an unfamiliar field? |
+| **문제 발견력**<br>Problem Discovery | 다른 사람이 놓친 중요한 문제를 발견할 수 있는가?<br>Can I spot an important problem others have missed? |
+| **판단력**<br>Judgment | AI가 제시한 여러 해결책 중 올바른 방법을 선택할 수 있는가?<br>Can I choose the right approach from the options AI suggests? |
+| **실행력**<br>Execution | 선택한 방법을 실제 환경에 적용하고 성과를 입증할 수 있는가?<br>Can I put that approach into practice and demonstrate the results? |
+| **개선력**<br>Improvement | 실패했을 때 내가 잘못 알고 있던 점을 바로잡고 다시 실행할 수 있는가?<br>When I fail, can I correct what I misunderstood and try again? |
+
+## 공개 자료 | Resources
 
 | 분류 / Category | 공개 대상 / What We Share |
 | :--- | :--- |
-| **01　연구와 데이터**<br>Research & Data | 연구 보고서, 방법론, 데이터셋, 벤치마크<br>Research reports, methodologies, datasets, and benchmarks |
-| **02　지식과 교육**<br>Knowledge & Education | 도메인 지식, 교안, 실습 자료<br>Domain knowledge, lesson plans, and hands-on exercises |
-| **03　스킬과 에이전트**<br>Skills & Agents | 스킬, 에이전트, 오케스트레이션<br>Skills, agents, and orchestration workflows |
-| **04　소프트웨어와 도구**<br>Software & Tools | 오픈소스, 독립 프로그램, 라이브러리, CLI, MCP 서버<br>Open-source software, standalone apps, libraries, CLI tools, and MCP servers |
-| **05　디자인과 창작 자산**<br>Creative Assets | 디자인 시스템, 템플릿, 그래픽, 영상 소재<br>Design systems, templates, graphics, and video assets |
-
-현재 등록된 자산은 없습니다. [선정 기준과 등록 방법](https://github.com/kimkuk067-bit/kimkuk067-bit/blob/main/ASSETS.md)<br>
-No assets listed yet. [Selection and publishing guidelines (in Korean)](https://github.com/kimkuk067-bit/kimkuk067-bit/blob/main/ASSETS.md)
+| **연구와 데이터**<br>Research & Data | 연구 보고서, 방법론, 데이터셋, 벤치마크<br>Research reports, methodologies, datasets, and benchmarks |
+| **지식과 교육**<br>Knowledge & Education | 도메인 지식, 교안, 실습 자료<br>Domain knowledge, lesson plans, and hands-on exercises |
+| **스킬과 에이전트**<br>Skills & Agents | 스킬, 에이전트, 오케스트레이션<br>Skills, agents, and orchestration workflows |
+| **소프트웨어와 도구**<br>Software & Tools | 오픈소스, 독립 프로그램, 라이브러리, CLI, MCP 서버<br>Open-source software, standalone apps, libraries, CLI tools, and MCP servers |
+| **디자인과 창작 자산**<br>Creative Assets | 디자인 시스템, 템플릿, 그래픽, 영상 소재<br>Design systems, templates, graphics, and video assets |
 
 ## [서비스 개발 포트폴리오 | Service Development Portfolio](https://github.com/kimkuk067-bit/ai-portfolio)
 
@@ -38,5 +35,4 @@ AI 작업 관리, 기업 IT 지원, 콘텐츠 제작, 시장 분석 분야에서
 Explore six projects in AI workflow management, enterprise IT support, content production, and market analysis. Each case explains the problem I identified, what I built, and what I verified.
 
 [서비스별 화면과 검증 기록 / Project Screenshots and Tests](https://github.com/kimkuk067-bit/ai-portfolio)  
-[해커톤 코드와 데모 / Hackathon Code and Demo](https://github.com/kimkuk067-bit/market-atlas-cmc-hackathon)  
-[개발 포트폴리오 PDF / Development Portfolio (PDF)](https://github.com/kimkuk067-bit/ai-portfolio/blob/main/docs/01-development.pdf)
+[해커톤 코드와 데모 / Hackathon Code and Demo](https://github.com/kimkuk067-bit/market-atlas-cmc-hackathon)
