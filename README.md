@@ -22,7 +22,7 @@ With AI, no field is off limits. I explore problems across disciplines and share
 
 | 분류 / Category | 공개 대상 / What We Share |
 | :--- | :--- |
-| **연구와 데이터**<br>Research & Data | 연구 보고서, 방법론, 데이터셋, 벤치마크<br>Research reports, methodologies, datasets, and benchmarks |
+| [**연구와 데이터**](https://github.com/kimkuk067-bit/kimkuk067-bit/tree/main/assets/ai-research)<br>Research & Data | 연구 보고서, 방법론, 데이터셋, 벤치마크<br>Research reports, methodologies, datasets, and benchmarks<br><br>[AI 인용 최적화와 근거 보존](https://github.com/kimkuk067-bit/kimkuk067-bit/tree/main/assets/ai-research/studies/01-citations) / Citation Optimization and Evidence Retention<br>[AI 수치 오류 교정과 정답 보존](https://github.com/kimkuk067-bit/kimkuk067-bit/tree/main/assets/ai-research/studies/02-corrections) / Numerical Correction and Answer Preservation |
 | **지식과 교육**<br>Knowledge & Education | 도메인 지식, 교안, 실습 자료<br>Domain knowledge, lesson plans, and hands-on exercises |
 | **스킬과 에이전트**<br>Skills & Agents | 스킬, 에이전트, 오케스트레이션<br>Skills, agents, and orchestration workflows |
 | **소프트웨어와 도구**<br>Software & Tools | 오픈소스, 독립 프로그램, 라이브러리, CLI, MCP 서버<br>Open-source software, standalone apps, libraries, CLI tools, and MCP servers |
