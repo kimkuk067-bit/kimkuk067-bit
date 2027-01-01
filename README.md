@@ -26,7 +26,7 @@ With AI, no field is off limits. I explore problems across disciplines and share
 | **지식과 교육**<br>Knowledge & Education | 도메인 지식, 기술 문서, 커리큘럼, 실습 자료<br>Domain knowledge, technical documentation, curricula, and hands-on exercises |
 | **AI 스킬**<br>AI Skills | 전문 작업 지침, 스킬 문서, 실행 절차<br>Task-specific instructions, skill guides, and procedures |
 | **AI 에이전트**<br>AI Agents | 직무 전문 에이전트, 업무 수행 에이전트<br>Role-specific agents and agents for workplace tasks |
-| **소프트웨어와 도구**<br>Software & Tools | 무료 프로그램, 오케스트레이션 도구, 라이브러리, 개발 도구<br>Free applications, orchestration tools, libraries, and developer tools |
+| **소프트웨어와 도구**<br>Software & Tools | 무료 프로그램, 오케스트레이션 도구, 라이브러리, 개발 도구<br>Free applications, orchestration tools, libraries, and developer tools<br><br>[Dokkaebi Lab 오케스트레이션 시스템 설계](https://github.com/kimkuk067-bit/kimkuk067-bit/tree/main/assets/software/orchestration) / AI Orchestration System Design |
 | **디자인과 창작 자료**<br>Design & Creative Resources | 디자인 시스템, 아이콘, 템플릿, 편집 가능한 창작 자료<br>Design systems, icons, templates, and editable creative files |
 
 ## [서비스 개발 포트폴리오 | Service Development Portfolio](https://github.com/kimkuk067-bit/ai-portfolio)
