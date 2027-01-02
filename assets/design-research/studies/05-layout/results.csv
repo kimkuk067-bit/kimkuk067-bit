@@ -1,0 +1,8 @@
+metric,count,unit
+layout_widths,21,widths
+screen_states,1854,states
+detail_checks,9,widths
+overflow_rechecked_1,900,css_px
+overflow_rechecked_2,912,css_px
+replay_series,10,series
+matching_replay_values,240,values

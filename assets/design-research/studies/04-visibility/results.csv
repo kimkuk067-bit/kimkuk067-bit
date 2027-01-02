@@ -1,0 +1,13 @@
+condition,projected_px,visible_px,visible_pct
+baseline,6384,6248,97.87
+foreground_ring_x_0.49,6384,1328,20.80
+solid_disc,6384,6248,97.87
+five_fins,6384,6248,97.87
+matte,6384,6248,97.87
+opposite_light,6384,6248,97.87
+orthographic,5907,5713,96.72
+near_perspective,6837,6730,98.43
+three_tones,6384,6248,97.87
+opposite_oblique,5411,2840,52.49
+low_front,5761,5756,99.91
+isometric,5913,5180,87.60

@@ -1,0 +1,4 @@
+variant,frames,delay_ms,crossing_frames,wave_during_shrink_frames,min_gap_px
+A,360,0,0,0,7.05
+B,360,240,87,54,-17.37
+C,360,50,0,0,4.44
